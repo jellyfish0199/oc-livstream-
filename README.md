@@ -99,19 +99,6 @@ python3 -m http.server 8000
 
 首次打开会从 CDN 加载两个依赖：`onnxruntime-web`（本地推理）和 `html-to-image`（导出）。字体「站酷快乐体」来自 Google Fonts。所以第一次打开需要联网；之后浏览器会缓存。
 
----
-
-## 部署到 GitHub Pages
-
-1. 新建一个仓库，把本目录所有文件推到 `main` 分支（根目录就是 `index.html`）。
-2. 仓库 **Settings → Pages**，Source 选 `Deploy from a branch`，分支选 `main`、目录选 `/ (root)`，保存。
-3. 等一两分钟，访问 `https://<你的用户名>.github.io/<仓库名>/`。
-
-所有资源都是相对路径，放在仓库子路径下也能正常跑。
-
-> 仓库里带了 28MB 的模型文件（`assets/models/`），GitHub 单文件限制是 100MB，直接推没问题；如果以后换成更大的模型，可以考虑 Git LFS。
-
----
 
 ## 目录结构
 
